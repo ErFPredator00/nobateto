@@ -1,0 +1,1 @@
+pip install fastapi -i https://mirror.cdn.ir/repository/pypi/simple
